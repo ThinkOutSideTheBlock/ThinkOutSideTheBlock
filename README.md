@@ -12,7 +12,11 @@
   <a href="https://github.com/ThinkOutSideTheBlock">Browse repositories ↗</a>
 </p>
 
-I build analytical and computational systems for decisions under uncertainty — connecting capital markets, operational capacity, machine intelligence and human preferences. My work favours explicit assumptions, reproducible evidence and clear boundaries between what a model shows and what it cannot claim.
+My path is T-shaped: deep, hands-on work in blockchain and software engineering, supported by a broader understanding of markets, product, AI, and operations research.
+
+I’m drawn to problems where technology meets real-world constraints. ژapital allocation, scarce resources, imperfect information, and competing objectives. I build and study computational systems around these problems, from DeFi mechanisms and verifiable computation to operational optimization and decision models.
+
+I care about making the reasoning behind a system as solid as the system itself: explicit assumptions, reproducible results, and claims that stay within the limits of the evidence.
 
 ### Selected systems
 
